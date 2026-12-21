@@ -1,0 +1,19 @@
+{
+  "generator": "pvkscreen calibrate assess 0.1.0",
+  "measured_cells": 14,
+  "before_correction": {
+    "mean_absolute_error": 7.272728650089759,
+    "mean_bias_measured_minus_predicted": -7.272728650089759,
+    "spearman_rank_correlation": 0.9604395604395607,
+    "kendall_tau": 0.8901098901098902
+  },
+  "after_correction_leave_one_out": {
+    "mean_absolute_error": 1.2490199662198116,
+    "mean_bias_measured_minus_predicted": 0.22987695282134407,
+    "spearman_rank_correlation": 0.8725274725274725,
+    "kendall_tau": 0.7362637362637363
+  },
+  "correction_helps": true,
+  "verdict": "Correction reduces the mean absolute error from 7.27 to 1.25.",
+  "correction_type": "gaussian process"
+}

@@ -1,0 +1,209 @@
+{
+  "generator": "pvkscreen surrogate train 0.1.0",
+  "dataset": "dataset.csv",
+  "rows": 2000,
+  "target": "pce_pct",
+  "features": [
+    "thickness_nm",
+    "defect_density_cm3",
+    "interface_defect_density_cm2",
+    "doping_cm3",
+    "htl_mobility_cm2_Vs",
+    "series_resistance_ohm_cm2",
+    "band_gap_eV",
+    "mobility_cm2_Vs"
+  ],
+  "log_scaled": [
+    "defect_density_cm3",
+    "interface_defect_density_cm2",
+    "doping_cm3",
+    "htl_mobility_cm2_Vs"
+  ],
+  "split": "80% train / 20% test, 5-fold cross-validation, leave-one-material-out",
+  "models": {
+    "random_forest": {
+      "test_split": {
+        "r2": 0.9708921676806771,
+        "mae": 0.7964466382952071,
+        "rmse": 1.0410787480844939
+      },
+      "cross_validation_5fold": {
+        "r2": 0.9751395366922877,
+        "mae": 0.7606867420081042,
+        "rmse": 0.9888538344589692
+      },
+      "leave_one_material_out": {
+        "overall": {
+          "r2": 0.8891479820036099,
+          "mae": 1.721785334242624,
+          "rmse": 2.088090390400133
+        },
+        "by_material": {
+          "absorber_A": {
+            "r2": 0.7375193254868977,
+            "mae": 2.37525418897828,
+            "rmse": 2.940758840986015
+          },
+          "absorber_B": {
+            "r2": 0.9456191120101115,
+            "mae": 1.2419483693241231,
+            "rmse": 1.4330469962705261
+          },
+          "absorber_C": {
+            "r2": 0.9575583999057874,
+            "mae": 1.1060279325241558,
+            "rmse": 1.2819867929100006
+          },
+          "absorber_D": {
+            "r2": 0.9265295691600719,
+            "mae": 1.5108998081700826,
+            "rmse": 1.7071099521938742
+          },
+          "absorber_E": {
+            "r2": 0.8343143764868453,
+            "mae": 2.3747963722164793,
+            "rmse": 2.5575782709380523
+          }
+        }
+      }
+    },
+    "gradient_boosting": {
+      "test_split": {
+        "r2": 0.982308891213874,
+        "mae": 0.6522294058702707,
+        "rmse": 0.8116264195634497
+      },
+      "cross_validation_5fold": {
+        "r2": 0.9861136209929205,
+        "mae": 0.5867127705672665,
+        "rmse": 0.7390469008587642
+      },
+      "leave_one_material_out": {
+        "overall": {
+          "r2": 0.9002627114894832,
+          "mae": 1.6214949948405115,
+          "rmse": 1.98064331057609
+        },
+        "by_material": {
+          "absorber_A": {
+            "r2": 0.7411723646639112,
+            "mae": 2.429762066684768,
+            "rmse": 2.9202233345109088
+          },
+          "absorber_B": {
+            "r2": 0.9589981797915724,
+            "mae": 1.0654258075064271,
+            "rmse": 1.2443394045509606
+          },
+          "absorber_C": {
+            "r2": 0.9727299560427836,
+            "mae": 0.8790613055480793,
+            "rmse": 1.0276153800724377
+          },
+          "absorber_D": {
+            "r2": 0.9063782159153085,
+            "mae": 1.7821165931301401,
+            "rmse": 1.927052991545799
+          },
+          "absorber_E": {
+            "r2": 0.8792002735350755,
+            "mae": 1.9511092013331435,
+            "rmse": 2.1838333590092875
+          }
+        }
+      }
+    },
+    "neural_network": {
+      "test_split": {
+        "r2": 0.9904903059369357,
+        "mae": 0.44849815969224444,
+        "rmse": 0.5950615945391751
+      },
+      "cross_validation_5fold": {
+        "r2": 0.9908359094618802,
+        "mae": 0.4307665923042475,
+        "rmse": 0.6003744178350119
+      },
+      "leave_one_material_out": {
+        "overall": {
+          "r2": 0.9552993457832288,
+          "mae": 0.9941458551173069,
+          "rmse": 1.3259722418539905
+        },
+        "by_material": {
+          "absorber_A": {
+            "r2": 0.8502904098002356,
+            "mae": 1.9096717444598301,
+            "rmse": 2.220933502446289
+          },
+          "absorber_B": {
+            "r2": 0.971436397699489,
+            "mae": 0.9054652593963839,
+            "rmse": 1.0385891338473912
+          },
+          "absorber_C": {
+            "r2": 0.9839182978187968,
+            "mae": 0.584567782529171,
+            "rmse": 0.7891393216619286
+          },
+          "absorber_D": {
+            "r2": 0.9817793972361561,
+            "mae": 0.6618102277546332,
+            "rmse": 0.8501324052845043
+          },
+          "absorber_E": {
+            "r2": 0.9636690350473418,
+            "mae": 0.9092142614465172,
+            "rmse": 1.197636398951873
+          }
+        }
+      }
+    }
+  },
+  "feature_importance": [
+    {
+      "feature": "defect_density_cm3",
+      "mean_drop_in_r2": 1.709151516660444,
+      "std": 0.058309413522044204
+    },
+    {
+      "feature": "thickness_nm",
+      "mean_drop_in_r2": 0.1790657895707662,
+      "std": 0.009163783838236907
+    },
+    {
+      "feature": "interface_defect_density_cm2",
+      "mean_drop_in_r2": 0.07566748724965237,
+      "std": 0.0034161330308304094
+    },
+    {
+      "feature": "doping_cm3",
+      "mean_drop_in_r2": 0.04231975657761652,
+      "std": 0.0037522286685224737
+    },
+    {
+      "feature": "mobility_cm2_Vs",
+      "mean_drop_in_r2": 0.028414195679244202,
+      "std": 0.001901198743928687
+    },
+    {
+      "feature": "band_gap_eV",
+      "mean_drop_in_r2": 0.0237942084990563,
+      "std": 0.001513923973346015
+    },
+    {
+      "feature": "series_resistance_ohm_cm2",
+      "mean_drop_in_r2": 0.021953604112804948,
+      "std": 0.0015027166933769165
+    },
+    {
+      "feature": "htl_mobility_cm2_Vs",
+      "mean_drop_in_r2": 2.5501658900128898e-05,
+      "std": 0.00017124457344738273
+    }
+  ],
+  "uncertainty_check": {
+    "note": "correlation between the forest's own spread and its actual error on the test split",
+    "spearman": 0.26597547484671774
+  }
+}

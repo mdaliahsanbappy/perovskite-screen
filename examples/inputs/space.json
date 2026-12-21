@@ -1,0 +1,59 @@
+{
+  "_note": "ILLUSTRATIVE design space. The five absorbers are generic placeholders that differ only in the listed properties. Replace them with the input values from your own published tables before drawing any conclusion about a real material.",
+  "materials": {
+    "absorber_A": {
+      "band_gap_eV": 1.1,
+      "mobility_cm2_Vs": 30.0
+    },
+    "absorber_B": {
+      "band_gap_eV": 1.3,
+      "mobility_cm2_Vs": 20.0
+    },
+    "absorber_C": {
+      "band_gap_eV": 1.5,
+      "mobility_cm2_Vs": 12.0
+    },
+    "absorber_D": {
+      "band_gap_eV": 1.7,
+      "mobility_cm2_Vs": 8.0
+    },
+    "absorber_E": {
+      "band_gap_eV": 1.9,
+      "mobility_cm2_Vs": 5.0
+    }
+  },
+  "ranges": {
+    "thickness_nm": {
+      "low": 100,
+      "high": 1500
+    },
+    "defect_density_cm3": {
+      "low": 1000000000000.0,
+      "high": 1e+17,
+      "scale": "log"
+    },
+    "interface_defect_density_cm2": {
+      "low": 1000000000.0,
+      "high": 100000000000000.0,
+      "scale": "log"
+    },
+    "doping_cm3": {
+      "low": 100000000000000.0,
+      "high": 1e+18,
+      "scale": "log"
+    },
+    "htl_mobility_cm2_Vs": {
+      "low": 0.0001,
+      "high": 1.0,
+      "scale": "log"
+    },
+    "series_resistance_ohm_cm2": {
+      "low": 0.5,
+      "high": 5.0
+    }
+  },
+  "fixed": {
+    "temperature_K": 300.0,
+    "irradiance_W_m2": 1000.0
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "generator": "pvkscreen thermal yield 0.1.0",
+  "weather": "synthetic_weather_hot_humid.csv",
+  "results": [
+    {
+      "rank_by_energy": 1,
+      "design": "design_mid_gap",
+      "material": "design_mid_gap",
+      "efficiency_at_test_condition_pct": 25.0832409386,
+      "insolation_kWh_m2": 2331.4874,
+      "energy_kWh_m2": 556.9813765136,
+      "energy_if_always_25C_kWh_m2": 574.8746562987,
+      "loss_from_heating_pct": 3.1125532478,
+      "average_efficiency_in_use_pct": 23.8895297703,
+      "irradiance_weighted_cell_temp_C": 41.0925534015,
+      "peak_cell_temp_C": 71.5508373786,
+      "temperature_model": "faiman",
+      "rows_used": 4274,
+      "rank_by_test_efficiency": 1
+    },
+    {
+      "rank_by_energy": 2,
+      "design": "design_low_gap",
+      "material": "design_low_gap",
+      "efficiency_at_test_condition_pct": 24.5242450557,
+      "insolation_kWh_m2": 2331.4874,
+      "energy_kWh_m2": 540.364614183,
+      "energy_if_always_25C_kWh_m2": 562.6177536206,
+      "loss_from_heating_pct": 3.9552856792,
+      "average_efficiency_in_use_pct": 23.1768189776,
+      "irradiance_weighted_cell_temp_C": 41.0925534015,
+      "peak_cell_temp_C": 71.5508373786,
+      "temperature_model": "faiman",
+      "rows_used": 4274,
+      "rank_by_test_efficiency": 2
+    },
+    {
+      "rank_by_energy": 3,
+      "design": "design_high_gap",
+      "material": "design_high_gap",
+      "efficiency_at_test_condition_pct": 22.7917483065,
+      "insolation_kWh_m2": 2331.4874,
+      "energy_kWh_m2": 508.3298156411,
+      "energy_if_always_25C_kWh_m2": 521.3977811059,
+      "loss_from_heating_pct": 2.5063331564,
+      "average_efficiency_in_use_pct": 21.8028120436,
+      "irradiance_weighted_cell_temp_C": 41.0925534015,
+      "peak_cell_temp_C": 71.5508373786,
+      "temperature_model": "faiman",
+      "rows_used": 4274,
+      "rank_by_test_efficiency": 3
+    }
+  ]
+}

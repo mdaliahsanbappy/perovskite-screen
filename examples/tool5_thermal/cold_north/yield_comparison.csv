@@ -1,0 +1,4 @@
+rank_by_energy,design,material,efficiency_at_test_condition_pct,insolation_kWh_m2,energy_kWh_m2,energy_if_always_25C_kWh_m2,loss_from_heating_pct,average_efficiency_in_use_pct,irradiance_weighted_cell_temp_C,peak_cell_temp_C,temperature_model,rows_used,rank_by_test_efficiency
+1,design_mid_gap,design_mid_gap,25.083,1924.9,467.99,471.33,0.70936,24.312,28.856,61.714,faiman,4152,1
+2,design_low_gap,design_low_gap,24.524,1924.9,457.18,461.3,0.89249,23.751,28.856,61.714,faiman,4152,2
+3,design_high_gap,design_high_gap,22.792,1924.9,424.73,427.22,0.58389,22.065,28.856,61.714,faiman,4152,3

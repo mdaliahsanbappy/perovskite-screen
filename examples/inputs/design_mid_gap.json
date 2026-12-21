@@ -1,0 +1,8 @@
+{
+  "material": "design_mid_gap",
+  "band_gap_eV": 1.45,
+  "mobility_cm2_Vs": 14.0,
+  "thickness_nm": 600,
+  "defect_density_cm3": 100000000000000.0,
+  "interface_defect_density_cm2": 10000000000.0
+}

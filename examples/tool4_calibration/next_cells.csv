@@ -1,0 +1,6 @@
+rank,material,thickness_nm,defect_density_cm3,interface_defect_density_cm2,doping_cm3,htl_mobility_cm2_Vs,series_resistance_ohm_cm2,temperature_K,irradiance_W_m2,band_gap_eV,mobility_cm2_Vs,predicted_simulation,correction,predicted_corrected,uncertainty,outside_training_range,score
+1,absorber_C,733.88,5.7949e+12,1.3658e+09,2.18e+16,0.0055677,0.63953,300,1000,1.5,12,27.748,-9.8005,17.948,1.1647,False,19.695
+2,absorber_C,454.94,1.5833e+12,3.8235e+09,3.4954e+16,0.0012527,1.2293,300,1000,1.5,12,26.585,-9.5066,17.079,1.5793,False,19.448
+3,absorber_C,649.73,2.0972e+12,3.7144e+10,9.307e+17,0.01152,3.038,300,1000,1.5,12,26.121,-9.1215,16.999,1.3977,False,19.096
+4,absorber_D,1171.6,2.5356e+12,6.7387e+09,5.1574e+17,0.54216,1.3839,300,1000,1.7,8,26.049,-9.4048,16.644,1.4128,False,18.763
+5,absorber_A,464.17,2.439e+12,5.6841e+10,2.3433e+17,0.035171,1.2502,300,1000,1.1,30,25.898,-9.1636,16.734,1.3436,False,18.749

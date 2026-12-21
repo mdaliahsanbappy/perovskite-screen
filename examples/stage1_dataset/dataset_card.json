@@ -1,0 +1,83 @@
+{
+  "created_utc": "2026-12-21T06:44:18+00:00",
+  "generator": "pvkscreen dataset generate 0.1.0",
+  "kind": "SIMULATED designs from the reduced-order device model; not measurements",
+  "seed": 0,
+  "rows": 2000,
+  "n_per_material": 400,
+  "materials": {
+    "absorber_A": {
+      "band_gap_eV": 1.1,
+      "mobility_cm2_Vs": 30.0
+    },
+    "absorber_B": {
+      "band_gap_eV": 1.3,
+      "mobility_cm2_Vs": 20.0
+    },
+    "absorber_C": {
+      "band_gap_eV": 1.5,
+      "mobility_cm2_Vs": 12.0
+    },
+    "absorber_D": {
+      "band_gap_eV": 1.7,
+      "mobility_cm2_Vs": 8.0
+    },
+    "absorber_E": {
+      "band_gap_eV": 1.9,
+      "mobility_cm2_Vs": 5.0
+    }
+  },
+  "ranges": {
+    "thickness_nm": {
+      "low": 100,
+      "high": 1500
+    },
+    "defect_density_cm3": {
+      "low": 1000000000000.0,
+      "high": 1e+17,
+      "scale": "log"
+    },
+    "interface_defect_density_cm2": {
+      "low": 1000000000.0,
+      "high": 100000000000000.0,
+      "scale": "log"
+    },
+    "doping_cm3": {
+      "low": 100000000000000.0,
+      "high": 1e+18,
+      "scale": "log"
+    },
+    "htl_mobility_cm2_Vs": {
+      "low": 0.0001,
+      "high": 1.0,
+      "scale": "log"
+    },
+    "series_resistance_ohm_cm2": {
+      "low": 0.5,
+      "high": 5.0
+    }
+  },
+  "fixed": {
+    "temperature_K": 300.0,
+    "irradiance_W_m2": 1000.0
+  },
+  "conventions": "65408707da94",
+  "outputs": {
+    "voc_V": {
+      "min": 0.3312193597062262,
+      "max": 1.6157874989305452
+    },
+    "jsc_mA_cm2": {
+      "min": 1.3561102716126112,
+      "max": 40.37147677148818
+    },
+    "ff_pct": {
+      "min": 49.06046281437384,
+      "max": 89.93749267868631
+    },
+    "pce_pct": {
+      "min": 1.0635598521722631,
+      "max": 29.221780795075595
+    }
+  }
+}
